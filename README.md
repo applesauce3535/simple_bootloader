@@ -1,0 +1,2 @@
+# Minimal Bootloader Wrote for my OS
+A very simple and minimal bootloader wrote for my toy operating system, putting it up here so as to not let the effort, time, and code put into it go to waste. I may add more complex features to it someday and use it as my operating system's bootloader again, but for now I'm just going to let it sit here.
